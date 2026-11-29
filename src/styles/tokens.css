@@ -1,0 +1,35 @@
+/* Design tokens. Every colour, radius and shadow in the app comes from here. */
+:root {
+  --bg: #f4f6fb; --surface: #ffffff; --surface-2: #f7f8fc; --surface-3: #eef1f8;
+  --ink: #0c1327; --ink-2: #353f5c; --muted: #606a89; --line: #e5e9f3; --line-2: #d6dbea;
+  --brand-orange: #f4592b; --brand-green: #0f9d6b; --brand-blue: #2f4bb8;
+  --ok: #047857; --ok-bg: #e3f7ee; --warn: #8a5208; --warn-bg: #fdf1d8; --bad: #b4232f; --bad-bg: #fdeaec;
+  --info: #2447c4; --info-bg: #e8eefe; --violet: #5b34d6; --violet-bg: #efeafd; --neutral: #4b5575; --neutral-bg: #eceff6;
+  --c1: #10a37f; --c2: #f59e0b; --c3: #6366f1; --c4: #ec5f8a; --c5: #0ea5e9; --c6: #8b5cf6;
+  --r: 14px; --r-lg: 20px;
+  --sh-1: 0 1px 2px rgba(15, 23, 55, .05), 0 1px 3px rgba(15, 23, 55, .04);
+  --sh-2: 0 2px 4px rgba(15, 23, 55, .04), 0 16px 32px -22px rgba(15, 23, 55, .22);
+  --sh-3: 0 30px 70px -24px rgba(10, 16, 45, .42);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --sidebar-w: 264px;
+  --font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --acc: #0b805f; --acc-2: #0b665e; --acc-text: #04734f; --side-1: #06281f; --side-2: #0a3b31; --glow: #2dd4bf;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #080c18; --surface: #101628; --surface-2: #151c31; --surface-3: #1c243d;
+  --ink: #edf0fb; --ink-2: #c5cbe2; --muted: #929bbd; --line: #222b47; --line-2: #2e3858;
+  --ok: #62e3b0; --ok-bg: #0e3329; --warn: #f9ce72; --warn-bg: #382a0e; --bad: #ff9ea7; --bad-bg: #3d1820;
+  --info: #a3baff; --info-bg: #182552; --violet: #c4b2ff; --violet-bg: #261c4d; --neutral: #b9c1dc; --neutral-bg: #1f2741;
+  --sh-1: 0 0 0 1px rgba(255, 255, 255, .02); --sh-2: 0 18px 36px -22px rgba(0, 0, 0, .8);
+  color-scheme: dark;
+}
+/* One accent per portal, drawn from the logo's green and blue plus violet and orange. */
+[data-portal='member'] { --acc: #0b805f; --acc-2: #0b665e; --acc-text: #04734f; --side-1: #05251d; --side-2: #0a3d32; --glow: #2dd4bf; }
+[data-portal='hr'] { --acc: #6a45e6; --acc-2: #5530c9; --acc-text: #5530c9; --side-1: #170d38; --side-2: #2a1862; --glow: #a78bfa; }
+[data-portal='provider'] { --acc: #2459dd; --acc-2: #1c46b5; --acc-text: #1c46b5; --side-1: #07173a; --side-2: #0e2c66; --glow: #60a5fa; }
+[data-portal='partner'] { --acc: #bd430f; --acc-2: #98340b; --acc-text: #a83a0d; --side-1: #1c120f; --side-2: #3a2014; --glow: #fb923c; }
+:root[data-theme='dark'] [data-portal='member'] { --acc-text: #4fe0ad; }
+:root[data-theme='dark'] [data-portal='hr'] { --acc-text: #bba6ff; }
+:root[data-theme='dark'] [data-portal='provider'] { --acc-text: #8fb8ff; }
+:root[data-theme='dark'] [data-portal='partner'] { --acc-text: #ffab78; }
